@@ -14,8 +14,8 @@ Here's the list:
 
 ## Physical tasks
 
-[ ] It can gather, wash (correct settings for delicates), dry, fold laundry; it can pair socks; it can tidy up the laundry in the correct cupboards; it can find and operate a coin based laundrematte if necessary
-[ ] It can pick me up, drive a car to a location, find suitable parking or drop me off, and fuel/charge my car for me
+- [ ] It can gather, wash (correct settings for delicates), dry, fold laundry; it can pair socks; it can tidy up the laundry in the correct cupboards; it can find and operate a coin based laundrematte if necessary
+- [ ] It can pick me up, drive a car to a location, find suitable parking or drop me off, and fuel/charge my car for me
 [ ] It can think of a meal that fits the occasion, do grocery shopping at multiple shops if necessary, prepare and cook the meal, set the table, bring the food out when people are ready, tidy up afterwards and ensure the dishes are cleaned and put away
 [ ] It can wire a plug or light fitting (including the light itself) safely and correctly, including finding the correct breaker to switch before and after the work
 
