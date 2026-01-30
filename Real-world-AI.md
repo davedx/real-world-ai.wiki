@@ -18,6 +18,7 @@ Here's the list:
 * It can pick me up, drive a car to a location, find suitable parking or drop me off, and fuel/charge my car for me
 * It can think of a meal that fits the occasion, do grocery shopping at multiple shops if necessary, prepare and cook the meal, set the table, bring the food out when people are ready, tidy up afterwards and ensure the dishes are cleaned and put away
 * It can wire a plug or light fitting (including the light itself) safely and correctly, including finding the correct breaker to switch before and after the work
+* It can go shopping for a gift, choose something appropriate or fun for the stated recipient reasonably within budget, wrap the gift, write a considerate card, then post it or deliver it in person
 
 ## Non-physical tasks
 
