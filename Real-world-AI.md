@@ -1,4 +1,4 @@
-# Dave's list of real world AI and robotics things
+# Dave's list of real world AI and robotics tasks
 
 For AI and robotics to be truly useful, it needs to be able to perform real-world tasks.
 
